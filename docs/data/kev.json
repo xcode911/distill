@@ -1,7 +1,7 @@
 {
   "source": "CISA KEV",
   "catalogVersion": "2026.12.28",
-  "updatedAt": "2026-12-28T22:58:29.377082+00:00",
+  "updatedAt": "2026-12-29T07:39:51.080071+00:00",
   "vulnerabilities": [
     {
       "cveID": "CVE-2026-152654",
